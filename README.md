@@ -1,18 +1,18 @@
-# 🍽️ Problema de los Filósofos Comelones
+#  Problema de los Filósofos Comelones
 **Proyecto**: Filósofos Comelones - Implementación en C  
 **Autor**: kleft0009  
 **Archivo**: `filosofos.c`
 
 ---
 
-## 📋 DESCRIPCIÓN DEL PROBLEMA
+##  DESCRIPCIÓN DEL PROBLEMA
 Cinco filósofos se sientan en una mesa circular. Entre cada par hay un tenedor.  
 Para comer, un filósofo necesita tener acceso a ambos tenedores adyacentes (izquierdo y derecho).  
 Los tenedores son recursos compartidos: sin control puede haber race conditions, deadlock o starvation.
 
 ---
 
-## 🛠️ RESUMEN DE LA SOLUCIÓN EN ESTE CÓDIGO
+##  RESUMEN DE LA SOLUCIÓN EN ESTE CÓDIGO
 
 Esta implementación usa la **solución con estados y variables de condición**:
 
@@ -30,7 +30,7 @@ Esta implementación usa la **solución con estados y variables de condición**:
 
 ---
 
-## ✅ CÓMO SE EVITA CADA PROBLEMA
+##  CÓMO SE EVITA CADA PROBLEMA
 
 ### 1) Race Condition
 - **Problema**: Múltiples hilos acceden simultáneamente al array de estados.
@@ -49,7 +49,7 @@ Esta implementación usa la **solución con estados y variables de condición**:
 
 ---
 
-## 🚀 CÓMO COMPILAR Y EJECUTAR
+## CÓMO COMPILAR Y EJECUTAR
 
 **Compilar:**
 ```bash
@@ -74,7 +74,7 @@ Filosofo 2 terminó de comer.
 
 ---
 
-## 🔍 DETALLES DE IMPLEMENTACIÓN
+## DETALLES DE IMPLEMENTACIÓN
 
 ### Estructuras de Datos:
 - `int estado[N]`: Array con el estado actual de cada filósofo
@@ -88,10 +88,10 @@ Filosofo 2 terminó de comer.
 - `filosofo(void*)`: Ciclo infinito pensar → comer de cada hilo
 
 ### Ventajas de esta Solución:
-✅ Simple y elegante  
-✅ Evita deadlock por diseño  
-✅ Baja probabilidad de starvation  
-✅ Fácil de extender a N filósofos
+- Simple y elegante  
+- Evita deadlock por diseño  
+- Baja probabilidad de starvation  
+- Fácil de extender a N filósofos
 
 ---
 
